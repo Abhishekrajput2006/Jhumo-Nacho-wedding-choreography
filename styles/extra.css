@@ -349,3 +349,8 @@ footer .fnav a{text-decoration:none}footer .fnav a:hover{color:var(--rose)}
   footer{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 }
 main{overflow-x:clip}
+
+/* round logo + gold lettering */
+.top .logo img:first-child{height:58px;width:auto;filter:none}
+.top .logo img.bname{display:block;height:34px;width:auto;min-width:0;object-fit:contain;filter:brightness(.78) saturate(1.2)}
+@media(max-width:860px){.top .logo img:first-child{height:52px}.top .logo img.bname{height:28px;max-width:52vw}}

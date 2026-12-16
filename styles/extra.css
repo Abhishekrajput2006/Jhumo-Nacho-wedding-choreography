@@ -354,3 +354,20 @@ main{overflow-x:clip}
 .top .logo img:first-child{height:58px;width:auto;filter:none}
 .top .logo img.bname{display:block;height:34px;width:auto;min-width:0;object-fit:contain;filter:brightness(.78) saturate(1.2)}
 @media(max-width:860px){.top .logo img:first-child{height:52px}.top .logo img.bname{height:28px;max-width:52vw}}
+
+/* why we are different */
+.whyg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.whyg>div{padding:24px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.whyg h3{font:700 24px/1.2 var(--f-head);color:var(--wine);margin:0}
+.whyg .yrs{background:var(--wine);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.yrs b{font:700 64px/1 var(--f-head)}
+@media(max-width:760px){.whyg{grid-template-columns:1fr 1fr;gap:10px}.whyg>div{padding:16px}.whyg h3{font-size:20px}}
+
+/* why cards: hover */
+.whyg>div{position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s,background-color .3s}
+.whyg>div::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:5px;background:var(--marigold);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.whyg h3,.whyg p{transition:color .3s}
+.whyg>div:hover,.whyg>div:active{transform:translateY(-8px);box-shadow:0 20px 34px -18px rgba(123,18,54,.55);border-color:var(--marigold)}
+.whyg>div:not(.yrs):hover,.whyg>div:not(.yrs):active{background:var(--wine)}
+.whyg>div:not(.yrs):hover :is(h3,p),.whyg>div:not(.yrs):active :is(h3,p){color:#fff}
+.whyg>div:hover::after,.whyg>div:active::after{transform:scaleX(1)}

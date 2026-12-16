@@ -355,19 +355,31 @@ main{overflow-x:clip}
 .top .logo img.bname{display:block;height:34px;width:auto;min-width:0;object-fit:contain;filter:brightness(.78) saturate(1.2)}
 @media(max-width:860px){.top .logo img:first-child{height:52px}.top .logo img.bname{height:28px;max-width:52vw}}
 
-/* why we are different */
-.whyg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.whyg>div{padding:24px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
-.whyg h3{font:700 24px/1.2 var(--f-head);color:var(--wine);margin:0}
-.whyg .yrs{background:var(--wine);color:#fff;display:flex;flex-direction:column;justify-content:center}
-.yrs b{font:700 64px/1 var(--f-head)}
-@media(max-width:760px){.whyg{grid-template-columns:1fr 1fr;gap:10px}.whyg>div{padding:16px}.whyg h3{font-size:20px}}
+/* Why we're different */
+.whyus h2{color:var(--wine)}
+.whygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.whygrid figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.whygrid img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.whygrid figcaption{padding:18px 20px 22px}
+.whygrid h3{margin:0 0 4px;font:700 22px var(--f-head);color:var(--wine)}
+.whygrid p{margin:0;color:var(--muted)}
+.whyyears{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:32px;border-radius:22px;background:var(--wine);color:#fff}
+.whyyears b{font:700 clamp(96px,10vw,140px)/1 var(--f-head);color:var(--marigold)}
+.whyyears span{font-size:20px;font-weight:600;max-width:16ch}
+@media (max-width:900px){.whygrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.whygrid{grid-template-columns:1fr}}
 
-/* why cards: hover */
-.whyg>div{position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s,background-color .3s}
-.whyg>div::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:5px;background:var(--marigold);transform:scaleX(0);transform-origin:left;transition:transform .35s}
-.whyg h3,.whyg p{transition:color .3s}
-.whyg>div:hover,.whyg>div:active{transform:translateY(-8px);box-shadow:0 20px 34px -18px rgba(123,18,54,.55);border-color:var(--marigold)}
-.whyg>div:not(.yrs):hover,.whyg>div:not(.yrs):active{background:var(--wine)}
-.whyg>div:not(.yrs):hover :is(h3,p),.whyg>div:not(.yrs):active :is(h3,p){color:#fff}
-.whyg>div:hover::after,.whyg>div:active::after{transform:scaleX(1)}
+/* why we're different */
+.why h2{color:var(--wine)}
+.whygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.whygrid figure,.whygrid .years{margin:0;border-radius:18px;overflow:hidden}
+.whygrid figure{background:var(--card);border:1px solid var(--line)}
+.whygrid img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.whygrid figcaption{padding:16px 18px 20px}
+.whygrid h3{margin:0 0 4px;font:700 21px var(--f-head);color:var(--wine)}
+.whygrid p{margin:0;color:var(--muted)}
+.whygrid .years{display:flex;flex-direction:column;justify-content:center;padding:28px;background:var(--wine)}
+.years b{font:700 clamp(72px,9vw,120px)/1 var(--f-head);color:var(--marigold)}
+.whygrid .years h3{color:#fff}.whygrid .years p{color:#f1d9df}
+@media(max-width:900px){.whygrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.whygrid{grid-template-columns:1fr}}
